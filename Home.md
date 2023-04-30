@@ -7,7 +7,7 @@
 - [macOS Version Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/macOS-Version-Compatibility)
 - [Hardware Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Hardware-Compatibility)
 - [Installation](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Installation)
-- [BIOS Settings](#BIOS-Settings)
+- [BIOS Settings](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/BIOS-Settings)
 - [PAT Patch](#PAT-Patch)
 - [Sleep](#Sleep)
 - [Guides](#Guides)
