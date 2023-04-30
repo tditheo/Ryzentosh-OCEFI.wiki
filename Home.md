@@ -4,7 +4,7 @@
 
 ### Table of contents
 
-- [macOS Version Compatibility](#macOS-Version-Compatibility)
+- [macOS Version Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/macOS-Version-Compatibility)
 - [Hardware Compatibility](#Hardware-Compatibility)
 - [Installation](#Installation)
 - [BIOS Settings](#BIOS-Settings)
