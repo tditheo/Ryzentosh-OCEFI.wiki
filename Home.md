@@ -9,8 +9,19 @@
 - [Installation](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Installation)
 - [BIOS Settings](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/BIOS-Settings)
 - [PAT Patch](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/PAT-Patch)
-- [Sleep](#Sleep)
-- [Guides](#Guides)
+- [Sleep](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Fixing-Sleep)
+
+### Guides : 
+
+**- Creating USB installer: [\*click\*](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/)**
+
+**- OpenCore configuration: [\*click\*](https://dortania.github.io/OpenCore-Install-Guide/AMD/zen.html)**
+
+**- Post-Install: [\*click\*](https://dortania.github.io/OpenCore-Post-Install/)**
+
+**- Troubleshooting: [\*click\*](https://dortania.github.io/OpenCore-Install-Guide/troubleshooting/troubleshooting.html)**
+
+**- ACPI patching: [\*click\*](https://dortania.github.io/Getting-Started-With-ACPI/)**
 
 ## Credits : 
 
