@@ -1,1 +1,14 @@
-Welcome to the Ryzentosh-OCEFI wiki!
+## **Welcome on this wiki, if you search a setup guide for my EFI, you're at the good place !**
+
+## Below you can find the table of contents, but I suggest you to follow the guide in the entire.
+
+### Table of contents
+
+- [macOS Version Compatibility](#macOS-Version-Compatibility)
+- [Hardware Compatibility](#Hardware-Compatibility)
+- [Installation](#Installation)
+- [BIOS Settings](#BIOS-Settings)
+- [PAT Patch](#PAT-Patch)
+- [Sleep](#Sleep)
+- [Guides](#Guides)
+- [Credits](#Credits)
