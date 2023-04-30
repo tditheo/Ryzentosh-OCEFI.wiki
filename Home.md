@@ -8,7 +8,28 @@
 - [Hardware Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Hardware-Compatibility)
 - [Installation](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Installation)
 - [BIOS Settings](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/BIOS-Settings)
-- [PAT Patch](#PAT-Patch)
+- [PAT Patch](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/PAT-Patch)
 - [Sleep](#Sleep)
 - [Guides](#Guides)
-- [Credits](#Credits)
+
+## Credits : 
+
+**- [Apple](https://apple.com) for macOS**
+
+**- [AMD-OSX Developers](https://github.com/AMD-OSX) for kernel patches for AMD CPUs**
+
+**- [Acidanthera](https://github.com/acidanthera) for OpenCore and most of used kexts**
+
+**- [Trulyspinach](https://github.com/trulyspinach) for Ryzen power management and monitoring kexts**
+
+**- [Mieze](https://github.com/Mieze) for RealtekRTL8111 kext**
+
+**- [DhinakG](https://github.com/USBToolBox) for USBToolBox**
+
+**- [XLNC](https://github.com/naveenkrdy) for AppleMCEReportedDisabler kext**
+
+**- [Pavo](https://github.com/Pavo-IM) for research about AppleMCEReportedDisabler in Monterey**
+
+**- [Dortania](https://github.com/dortania) for OpenCore configuration guides**
+
+**- [NootInc](https://github.com/NootInc) (and his telegram group) for got AMD APU working on macOS**
