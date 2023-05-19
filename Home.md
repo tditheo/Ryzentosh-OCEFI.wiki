@@ -5,6 +5,7 @@
 ### Table of contents
 
 - [macOS Version Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/macOS-Version-Compatibility)
+- [IMPORTANT : SMBIOS SETUP](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/SMBios-Setup-(REQUIRED))
 - [Hardware Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Hardware-Compatibility)
 - [Installation](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Installation)
 - [BIOS Settings](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/BIOS-Settings)
