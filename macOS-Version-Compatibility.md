@@ -2,6 +2,8 @@
 
 ## macOS Version Compatibility
 
+- Sonoma (14.x) (Works)
+
 - Ventura (13.x) (Works)
 
 - Monterey (12.x) (NOT TESTED / Supposed to works)
