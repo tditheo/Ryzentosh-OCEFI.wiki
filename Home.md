@@ -5,7 +5,7 @@
 ### Table of contents
 
 - [macOS Version Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/macOS-Version-Compatibility)
-- [IMPORTANT : SMBIOS and AMD PATCHES SETUP](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/SMBios-Setup-(REQUIRED))
+- [IMPORTANT : SMBIOS and AMD PATCHES SETUP](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/SMBios-Setup-and-AMD-PATCHES-(REQUIRED))
 - [Hardware Compatibility](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Hardware-Compatibility)
 - [Installation](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/Installation)
 - [BIOS Settings](https://github.com/tditheo/Ryzentosh-OCEFI/wiki/BIOS-Settings)
