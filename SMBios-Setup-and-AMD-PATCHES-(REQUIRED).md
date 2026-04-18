@@ -39,7 +39,7 @@ Go to Kernel -> Patches and then you'll change the Replace section in the four f
 |   24 Core  |     `18`    |
 |   32 Core  |     `20`    |
 
-For exemple with my Ryzen 5 5500 which has 6 cores : 
+For example with a Ryzen 5 5500 which has 6 cores : 
 
 - B8<ins>**00**</ins>0000 0000 -> B8<ins>**06**</ins>0000 0000
 
