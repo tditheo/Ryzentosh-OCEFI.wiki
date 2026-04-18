@@ -8,13 +8,13 @@ This EFI is compatible with all Ryzen.
 
 | **Model**  | **Compatible?**               |
 | ---------- | ----------------------------- |
-| Integrated | (Almost) Yes, using [NootedRed](https://github.com/NootInc/NootedRed)|
+| Integrated | Nvidia : no ; Intel : yes, until 10th gen CPU ; AMD : yes, using [NootedRed](https://github.com/NootInc/NootedRed)|
 | Nvidia     | Partially <sup>1</sup>        |
-| AMD        | Yes <sup>2</sup> |
+| AMD        | Yes <sup>2</sup> except for Navi 3x / 4x|
 
-<sup>1</sup> NVidia GT(x) 600 / 700 was dropped in macOS 12 (Monterey), but you can revert this thanks to [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher). Other NVidia GPU are not supported.
+<sup>1</sup> Nvidia GT(x) 600 / 700 support was dropped in macOS 12 (Monterey), but you can revert this thanks to [OpenCore Legacy Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher). Other Nvidia GPU are not supported.
 
-<sup>2</sup> All Polaris / Vega / Navi GPU are supported in last macOS Version. Older GPUs can be not compatible or need FakeID (More information : [GPU Buyers Guide](https://dortania.github.io/GPU-Buyers-Guide/modern-gpus/amd-gpu.html#r7-r9)
+<sup>2</sup> All Polaris / Vega / Navi GPU are supported in last macOS Version. Older GPUs can be uncompatible or need FakeID (More information : [GPU Buyers Guide](https://dortania.github.io/GPU-Buyers-Guide/modern-gpus/amd-gpu.html#r7-r9)
 
 For **AMD Navi 10 / 21 / 23 Series GPUs (RX 5000 / 6000)** you need to add `agdpmod=pikera` to `boot-args` to fix the black screen issue.
 
@@ -22,7 +22,7 @@ For **AMD Navi 10 / 21 / 23 Series GPUs (RX 5000 / 6000)** you need to add `agdp
 
 ### Laptops
 
-Latops with Ryzen 3000 or below **may be** compatible using [NootedRed](https://github.com/NootInc/NootedRed)
+Latops with AMD Ryzen CPU **may be** compatible using [NootedRed](https://github.com/NootInc/NootedRed)
 
 ### Motherboards
 
