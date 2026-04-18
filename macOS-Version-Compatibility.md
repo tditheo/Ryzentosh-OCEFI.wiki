@@ -2,6 +2,10 @@
 
 ## macOS Version Compatibility
 
+- Tahoe (26.x) (Works)
+
+- Sequoia (15.x) (Works)
+
 - Sonoma (14.x) (Works)
 
 - Ventura (13.x) (Works)
