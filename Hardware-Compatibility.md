@@ -8,7 +8,7 @@ This EFI is compatible with all Ryzen.
 
 | **Model**  | **Compatible?**               |
 | ---------- | ----------------------------- |
-| Integrated | Nvidia : no ; Intel : yes, until 10th gen CPU ; AMD : yes, using [NootedRed](https://github.com/NootInc/NootedRed)|
+| Integrated | AMD : yes, using [NootedRed](https://github.com/NootInc/NootedRed)|
 | Nvidia     | Partially <sup>1</sup>        |
 | AMD        | Yes <sup>2</sup> except for Navi 3x / 4x|
 
