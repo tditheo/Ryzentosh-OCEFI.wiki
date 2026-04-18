@@ -34,8 +34,6 @@
 
 **- [Trulyspinach](https://github.com/trulyspinach) for Ryzen power management and monitoring kexts**
 
-**- [Mieze](https://github.com/Mieze) for RealtekRTL8111 kext**
-
 **- [DhinakG](https://github.com/USBToolBox) for USBToolBox**
 
 **- [XLNC](https://github.com/naveenkrdy) for AppleMCEReportedDisabler kext**
@@ -44,4 +42,4 @@
 
 **- [Dortania](https://github.com/dortania) for OpenCore configuration guides**
 
-**- [NootInc](https://github.com/NootInc) (and his telegram group) for got AMD APU working on macOS**
+**- [ChefKissInc](https://github.com/ChefKissInc) (and his telegram group) for getting AMD APU working on macOS**
